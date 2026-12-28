@@ -257,7 +257,7 @@ component. Set it before the first `render()` to see that one too.
 ## Credits
 
 Hercules is based on [yinaf](https://github.com/nicklynj/yinaf), a JavaScript
-framework by [nicklynj](https://github.com/nicklynj), a former co-worker of mine.
+(framework ? :)) by [nicklynj](https://github.com/nicklynj), a former co-worker of mine.
 A lot of the code here started there:
 
 - the `State → Store → Layer → Component` chain, and the shared `envoy`
