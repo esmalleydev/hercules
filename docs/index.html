@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hercules docs</title>
+    <style>
+      .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+      .columns > div { min-width: 0; overflow-wrap: anywhere; }
+      .columns > div:last-child { position: sticky; top: 0; align-self: start; }
+      .columns > div > div { margin: 4px 0; }
+      .row_watcher { border: 1px solid #999; padding: 6px; white-space: pre-wrap; }
+      body > .row_watcher { position: fixed; right: 16px; bottom: 16px; background: #ffc; }
+    </style>
+    <!-- Layers render themselves into body via Layer.render() -->
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+  </body>
+</html>

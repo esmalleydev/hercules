@@ -1,0 +1,342 @@
+{
+  "savedAt": "2026-12-04T21:13:12.047Z",
+  "node": "v24.15.0",
+  "platform": "win32 x64",
+  "results": {
+    "Layer: first render of a 100-row list > render": {
+      "hz": 2485.436768322348,
+      "mean": 0.5362845659163988,
+      "rme": 13.409357413306688
+    },
+    "Layer: a rendered 100-row list > write 1 row (1 row re-renders)": {
+      "hz": 157598.4912037779,
+      "mean": 0.007888594733602846,
+      "rme": 8.67861667409672
+    },
+    "Layer: a rendered 100-row list > batch-write every row (100 rows re-render)": {
+      "hz": 1646.5950777773517,
+      "mean": 0.7145645714285745,
+      "rme": 8.145850764611637
+    },
+    "Layer: a rendered 100-row list > render_current (list and every row rebuilt)": {
+      "hz": 2210.4875243408833,
+      "mean": 0.6019308062575272,
+      "rme": 12.451329349747532
+    },
+    "Layer: first render of a 1,000-row list > render": {
+      "hz": 148.12015636606617,
+      "mean": 7.313768115942035,
+      "rme": 7.7763193657576695
+    },
+    "Layer: a rendered 1,000-row list > write 1 row (1 row re-renders)": {
+      "hz": 97470.22356559108,
+      "mean": 0.012556597187344238,
+      "rme": 4.727710515456945
+    },
+    "Layer: a rendered 1,000-row list > batch-write every row (1,000 rows re-render)": {
+      "hz": 82.35528495001458,
+      "mean": 12.284849999999906,
+      "rme": 2.749747772171865
+    },
+    "Layer: a rendered 1,000-row list > render_current (list and every row rebuilt)": {
+      "hz": 126.14841612229753,
+      "mean": 8.540367187500037,
+      "rme": 7.7950120104460545
+    },
+    "Layer: first render of a 10,000-row list > render": {
+      "hz": 16.216740246425058,
+      "mean": 62.86221406250011,
+      "rme": 3.7715764724211605
+    },
+    "Layer: a rendered 10,000-row list > write 1 row (1 row re-renders)": {
+      "hz": 127204.48949276852,
+      "mean": 0.009740292983211768,
+      "rme": 8.686316211342307
+    },
+    "Layer: a rendered 10,000-row list > batch-write every row (10,000 rows re-render)": {
+      "hz": 10.035312158411351,
+      "mean": 100.45545312499988,
+      "rme": 2.4179744971854356
+    },
+    "Layer: a rendered 10,000-row list > render_current (list and every row rebuilt)": {
+      "hz": 13.020558747518498,
+      "mean": 77.84369843750024,
+      "rme": 3.1992566311208703
+    },
+    "Layer: stack 1 deep (100 pending rows per layer) > push and render a layer": {
+      "hz": 84157.45949064834,
+      "mean": 0.013531628372704968,
+      "rme": 6.445899365552055
+    },
+    "Layer: stack 1 deep (100 pending rows per layer) > render_clear": {
+      "hz": 37016.53534028862,
+      "mean": 0.027312820232697373,
+      "rme": 0.19012636345400907
+    },
+    "Layer: stack 10 deep (100 pending rows per layer) > push and render a layer": {
+      "hz": 80819.02877621519,
+      "mean": 0.012809173818386928,
+      "rme": 0.5336539836406429
+    },
+    "Layer: stack 10 deep (100 pending rows per layer) > render_previous": {
+      "hz": 57476.70800359653,
+      "mean": 0.01772707579948862,
+      "rme": 0.3498059373681412
+    },
+    "Layer: stack 10 deep (100 pending rows per layer) > render_previous, cancel": {
+      "hz": 99802.52989344434,
+      "mean": 0.010332184406836897,
+      "rme": 0.43262925633239757
+    },
+    "Layer: stack 10 deep (100 pending rows per layer) > render_replace": {
+      "hz": 20438.6060081392,
+      "mean": 0.0587856219139946,
+      "rme": 6.130832727575738
+    },
+    "Layer: stack 10 deep (100 pending rows per layer) > render_clear": {
+      "hz": 4902.357515365181,
+      "mean": 0.21365301153344435,
+      "rme": 2.589507051287676
+    },
+    "Layer: stack 50 deep (100 pending rows per layer) > push and render a layer": {
+      "hz": 60391.65041371445,
+      "mean": 0.01981724069588152,
+      "rme": 6.772881635890942
+    },
+    "Layer: stack 50 deep (100 pending rows per layer) > render_previous": {
+      "hz": 19539.43619269862,
+      "mean": 0.05228950120247884,
+      "rme": 0.3885072720658783
+    },
+    "Layer: stack 50 deep (100 pending rows per layer) > render_previous, cancel": {
+      "hz": 59343.09219794703,
+      "mean": 0.018992467808784285,
+      "rme": 4.979376980915164
+    },
+    "Layer: stack 50 deep (100 pending rows per layer) > render_replace": {
+      "hz": 5987.3538679091125,
+      "mean": 0.1929974527214407,
+      "rme": 6.750584890017822
+    },
+    "Layer: stack 50 deep (100 pending rows per layer) > render_clear": {
+      "hz": 650.8580137415655,
+      "mean": 1.560003738318507,
+      "rme": 2.102441105798455
+    },
+    "Render: 1,000 row readers (10,000 rows) > write a read row (1 re-render)": {
+      "hz": 107108.27954530508,
+      "mean": 0.011297266092698635,
+      "rme": 2.1867005265627975
+    },
+    "Render: 1,000 row readers (10,000 rows) > write an unread row (0 re-renders)": {
+      "hz": 460882.13442047656,
+      "mean": 0.002266671351082701,
+      "rme": 1.588933226804232
+    },
+    "Render: 1,000 row readers (10,000 rows) > batch 100 writes (100 re-renders)": {
+      "hz": 1990.6584515699046,
+      "mean": 0.5289779069762267,
+      "rme": 2.152988391532022
+    },
+    "Render: 1,000 table readers (100 rows) > 1 write, 1,000 re-renders": {
+      "hz": 8.141158596225138,
+      "mean": 123.56393437499767,
+      "rme": 1.9671950410280274
+    },
+    "Render: 1 reader of 10,000 rows > read by id, write 1 of its rows": {
+      "hz": 59.103280248016574,
+      "mean": 17.18576093749789,
+      "rme": 3.3153461550020262
+    },
+    "Render: 1 reader of 10,000 rows > read by scan, write 1 of its rows": {
+      "hz": 59.64510749922319,
+      "mean": 17.17682343750221,
+      "rme": 4.644568300956885
+    },
+    "Render: 100 creates, 20 table readers > unbatched (2,000 re-renders)": {
+      "hz": 9.457561352105333,
+      "mean": 113.26633906249982,
+      "rme": 6.47360682593164
+    },
+    "Render: 100 creates, 20 table readers > batched (20 re-renders)": {
+      "hz": 427.15590527695855,
+      "mean": 2.49776417910239,
+      "rme": 5.284521525662627
+    },
+    "Render: adopt tree (depth 7, fan-out 3, 3,280 units) > write the root row (3,280 re-renders)": {
+      "hz": 167.39564411560792,
+      "mean": 7.177725714285045,
+      "rme": 16.63817079403656
+    },
+    "Render: adopt tree (depth 7, fan-out 3, 3,280 units) > write a leaf row (1 re-render)": {
+      "hz": 55641.10754403088,
+      "mean": 0.024968091481100668,
+      "rme": 5.07778960489698
+    },
+    "Render: adopt tree (depth 7, fan-out 3, 3,280 units) > batch 100 leaf writes (100 re-renders)": {
+      "hz": 3052.641114673763,
+      "mean": 0.3489342637824418,
+      "rme": 3.242277045585281
+    },
+    "Render: build and dispose > 1,000 row readers": {
+      "hz": 201.8470590058745,
+      "mean": 5.171662886596415,
+      "rme": 6.029684079720334
+    },
+    "Render: build and dispose > 3,280-unit tree": {
+      "hz": 275.5722899897133,
+      "mean": 4.693571028035792,
+      "rme": 16.631680188857416
+    },
+    "Store.read (1,000 rows) > by id": {
+      "hz": 578934.6013083903,
+      "mean": 0.0018248751787856277,
+      "rme": 0.9300611577728777
+    },
+    "Store.read (1,000 rows) > 100 ids": {
+      "hz": 10778.361712097621,
+      "mean": 0.09625757459103605,
+      "rme": 1.2812039339945953
+    },
+    "Store.read (1,000 rows) > scan, 1/32 match": {
+      "hz": 2041.2102667719726,
+      "mean": 0.49559494549053407,
+      "rme": 0.9331329667704079
+    },
+    "Store.read (1,000 rows) > scan, 2 columns, 5 matches": {
+      "hz": 1868.9477211681494,
+      "mean": 0.5429086862105413,
+      "rme": 1.0297284298460652
+    },
+    "Store.read (1,000 rows) > scan, no match": {
+      "hz": 2202.6109093469436,
+      "mean": 0.4607604972378041,
+      "rme": 1.0099082175862308
+    },
+    "Store.read (1,000 rows) > whole table": {
+      "hz": 883.0932712113755,
+      "mean": 1.1488821100931024,
+      "rme": 1.41304782685729
+    },
+    "Store.read (10,000 rows) > by id": {
+      "hz": 586748.8998237603,
+      "mean": 0.001806843592543586,
+      "rme": 0.8270709561512881
+    },
+    "Store.read (10,000 rows) > 100 ids": {
+      "hz": 11072.639115147807,
+      "mean": 0.0940392897405221,
+      "rme": 1.2213822173707793
+    },
+    "Store.read (10,000 rows) > scan, 1/32 match": {
+      "hz": 130.81336010060724,
+      "mean": 7.998399999999947,
+      "rme": 6.34847788981702
+    },
+    "Store.read (10,000 rows) > scan, 2 columns, 5 matches": {
+      "hz": 120.6158065437267,
+      "mean": 8.43478437500107,
+      "rme": 3.5350643547507508
+    },
+    "Store.read (10,000 rows) > scan, no match": {
+      "hz": 134.32956022471018,
+      "mean": 7.611975757575374,
+      "rme": 4.046962079882774
+    },
+    "Store.read (10,000 rows) > whole table": {
+      "hz": 55.15504556621675,
+      "mean": 18.767659374998857,
+      "rme": 5.183224405596301
+    },
+    "Store.read (100,000 rows) > by id": {
+      "hz": 546552.749820667,
+      "mean": 0.0020997908609492826,
+      "rme": 2.0290996646404285
+    },
+    "Store.read (100,000 rows) > 100 ids": {
+      "hz": 10941.553138026131,
+      "mean": 0.0964239876590229,
+      "rme": 1.5567621364060895
+    },
+    "Store.read (100,000 rows) > scan, 1/32 match": {
+      "hz": 11.080045674961184,
+      "mean": 90.85278906250004,
+      "rme": 2.3416417093189574
+    },
+    "Store.read (100,000 rows) > scan, 2 columns, 5 matches": {
+      "hz": 11.918374832440662,
+      "mean": 84.03155468749902,
+      "rme": 0.9972758223104391
+    },
+    "Store.read (100,000 rows) > scan, no match": {
+      "hz": 12.937769530421113,
+      "mean": 77.7680531249989,
+      "rme": 2.246633493974404
+    },
+    "Store.read (100,000 rows) > whole table": {
+      "hz": 5.438719472910399,
+      "mean": 185.13700937499655,
+      "rme": 2.225601066001289
+    },
+    "Store.read through 1 layer (10,000 rows, 100 pending per layer) > by id": {
+      "hz": 497576.34135357675,
+      "mean": 0.0021354813359839805,
+      "rme": 0.7189449013433745
+    },
+    "Store.read through 1 layer (10,000 rows, 100 pending per layer) > scan, 1/32 match": {
+      "hz": 130.21564393395215,
+      "mean": 7.702689230769802,
+      "rme": 1.4159294811335748
+    },
+    "Store.read through 5 layers (10,000 rows, 100 pending per layer) > by id": {
+      "hz": 351665.77601964807,
+      "mean": 0.0030794778462929565,
+      "rme": 1.009460587977438
+    },
+    "Store.read through 5 layers (10,000 rows, 100 pending per layer) > scan, 1/32 match": {
+      "hz": 125.69852583718497,
+      "mean": 7.977803124996171,
+      "rme": 1.4166294461042468
+    },
+    "Store.read through 20 layers (10,000 rows, 100 pending per layer) > by id": {
+      "hz": 284409.164833599,
+      "mean": 0.0037368836040310416,
+      "rme": 0.8799338443784879
+    },
+    "Store.read through 20 layers (10,000 rows, 100 pending per layer) > scan, 1/32 match": {
+      "hz": 129.9627926569891,
+      "mean": 7.708692424246252,
+      "rme": 1.094735793426429
+    },
+    "Store writes (10,000 rows, no readers) > update 1 row": {
+      "hz": 407599.6981686423,
+      "mean": 0.0028356491065488153,
+      "rme": 2.8207382139625965
+    },
+    "Store writes (10,000 rows, no readers) > create 1,000, unbatched": {
+      "hz": 357.14408787929784,
+      "mean": 2.950415882354891,
+      "rme": 4.5152895881469295
+    },
+    "Store writes (10,000 rows, no readers) > create 1,000, batched": {
+      "hz": 360.58261314202707,
+      "mean": 2.9059410404603687,
+      "rme": 5.478387240710439
+    },
+    "Store bulk (10,000 pending rows) > load 100,000 rows": {
+      "hz": 2933948.1391187795,
+      "mean": 0.00041324021653830833,
+      "rme": 1.7338372863742704
+    },
+    "Store bulk (10,000 pending rows) > propagate to the layer below": {
+      "hz": 854.9377679355406,
+      "mean": 1.2036805288473547,
+      "rme": 2.7676900895294576
+    },
+    "Store bulk (10,000 pending rows) > diff, half unchanged": {
+      "hz": 264.4092518775342,
+      "mean": 3.800323484848238,
+      "rme": 1.2521054531746412
+    }
+  }
+}
